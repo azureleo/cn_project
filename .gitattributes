@@ -1,0 +1,7 @@
+* text=auto
+
+*.cc text eol=lf
+*.hpp text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+Makefile text eol=lf

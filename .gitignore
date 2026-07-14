@@ -1,0 +1,16 @@
+multi_server
+multi_server_v*
+chat.db
+chat.db-wal
+chat.db-shm
+*.pem
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.docx_review/
+.agents/
+.DS_Store
+Thumbs.db
